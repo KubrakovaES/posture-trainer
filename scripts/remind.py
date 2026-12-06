@@ -45,7 +45,7 @@ common = [
 ]
 pool = by_day.get(wd, []) + common
 phrase = random.choice(pool)
-text = f"🌱 Время для спины\n\n{phrase}\n\nБазовый уровень — 10 минут."
+text = f"Время для спины\n\n{phrase}\n\nБазовый уровень — 10 минут."
 api("sendMessage", chat_id=CHAT, text=text,
     reply_markup={"inline_keyboard": [[{"text": "Открыть тренажёр", "url": URL}]]})
 print("ok")
